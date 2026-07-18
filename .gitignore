@@ -12,6 +12,13 @@ dist
 dist-ssr
 *.local
 
+# 生成的超大 JSON 数据（由 scripts/ 生成，不提交）
+data/
+
+# Python 字节码缓存（运行 scripts/ 时自动生成，可随时重建）
+__pycache__/
+*.pyc
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
